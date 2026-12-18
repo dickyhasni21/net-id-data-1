@@ -1,0 +1,28 @@
+{
+  "title": "Pengabdi Setan (1982)",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Pengabdi Setan (1982).mp4",
+  "segmentTime": 2,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "Pengabdi Setan (1982).Indonesia.srt",
+      "cues": 653,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Pengabdi Setan (1982).English.srt",
+      "cues": 658,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T00:45:48Z"
+}
